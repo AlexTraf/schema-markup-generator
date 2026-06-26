@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Генератор микроразметки Schema.org (JSON-LD) для SEO</title>
+  <meta name="description" content="Бесплатный онлайн-инструмент для генерации валидной микроразметки Schema.org в формате JSON-LD: Organization, LocalBusiness, Product, Article, FAQ, Хлебные крошки." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Golos+Text:wght@400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="28" height="28" rx="8" fill="currentColor" opacity="0.12"/>
+            <path d="M10 11h12M10 16h12M10 21h7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="23.5" cy="21" r="2.5" stroke="currentColor" stroke-width="2.2"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Schema<span class="brand-accent">.org</span></strong>
+          <small>генератор JSON-LD</small>
+        </span>
+      </a>
+      <nav class="header-nav">
+        <a href="#tool">Инструмент</a>
+        <a href="#how">Как пользоваться</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">SEO-инструмент · структурированные данные</p>
+        <h1>Генератор микроразметки <span class="hl">Schema.org</span> в формате JSON-LD</h1>
+        <p class="lead">
+          Заполните форму — и получите валидную микроразметку для сайта. Google использует
+          её для расширенных сниппетов: рейтинги, цены, FAQ-аккордеоны, хлебные крошки и
+          карточки организаций в результатах поиска.
+        </p>
+        <div class="hero-tags">
+          <span>Organization</span>
+          <span>LocalBusiness</span>
+          <span>Product</span>
+          <span>Article</span>
+          <span>FAQ</span>
+          <span>Хлебные крошки</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="tool" id="tool">
+      <div class="wrap">
+        <div class="type-bar" role="tablist" aria-label="Тип разметки">
+          <button class="type-btn is-active" role="tab" data-type="Organization">Организация</button>
+          <button class="type-btn" role="tab" data-type="LocalBusiness">Локальный бизнес</button>
+          <button class="type-btn" role="tab" data-type="Product">Товар</button>
+          <button class="type-btn" role="tab" data-type="Article">Статья</button>
+          <button class="type-btn" role="tab" data-type="FAQPage">FAQ</button>
+          <button class="type-btn" role="tab" data-type="BreadcrumbList">Хлебные крошки</button>
+        </div>
+
+        <div class="tool-grid">
+          <div class="panel form-panel">
+            <div class="panel-head">
+              <h2 id="formTitle">Организация</h2>
+              <p id="formHint" class="panel-hint">Базовая разметка компании или сайта.</p>
+            </div>
+            <form id="form" class="form" autocomplete="off" novalidate></form>
+          </div>
+
+          <div class="panel output-panel">
+            <div class="panel-head output-head">
+              <h2>Результат JSON-LD</h2>
+              <div class="output-actions">
+                <span id="validBadge" class="badge badge-ok">Валидно</span>
+                <button id="copyBtn" class="copy-btn" type="button">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  <span>Скопировать</span>
+                </button>
+              </div>
+            </div>
+            <pre class="code-wrap"><code id="output" class="code"></code></pre>
+            <p class="output-foot">
+              Вставьте этот блок в <code>&lt;head&gt;</code> или перед закрывающим
+              <code>&lt;/body&gt;</code> страницы. Скрипт не отображается на сайте —
+              его читают только поисковые системы.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="wrap">
+        <h2 class="section-title">Как пользоваться</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Выберите тип</h3>
+            <p>Определите, что описывает страница: компанию, товар, статью или список вопросов.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>Заполните поля</h3>
+            <p>Разметка обновляется мгновенно при вводе. Пустые необязательные поля не попадают в код.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Скопируйте код</h3>
+            <p>Нажмите «Скопировать» и вставьте блок <code>&lt;script&gt;</code> в HTML нужной страницы.</p>
+          </li>
+          <li>
+            <span class="step-num">4</span>
+            <h3>Проверьте</h3>
+            <p>Прогоните URL через Google Rich Results Test или Яндекс.Вебмастер, чтобы убедиться в корректности.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="wrap faq-inner">
+        <h2 class="section-title">Частые вопросы</h2>
+        <details class="qa" open>
+          <summary>Что такое микроразметка Schema.org?</summary>
+          <p>Это словарь структурированных данных, понятный поисковым системам. С его помощью
+          вы явно сообщаете Google и Яндексу, что на странице товар, статья или организация,
+          а не просто текст. Поисковик может показать расширенный сниппет с дополнительной информацией.</p>
+        </details>
+        <details class="qa">
+          <summary>Почему именно JSON-LD?</summary>
+          <p>JSON-LD — рекомендованный Google формат. Он не смешивается с версткой: весь код
+          лежит в одном блоке <code>&lt;script type="application/ld+json"&gt;</code>, его легко
+          добавить, отредактировать и не сломать при этом разметку страницы.</p>
+        </details>
+        <details class="qa">
+          <summary>Куда вставлять полученный код?</summary>
+          <p>В исходный HTML страницы — обычно в секцию <code>&lt;head&gt;</code>. На один URL
+          можно добавить несколько блоков разметки разных типов (например, организацию и хлебные крошки).</p>
+        </details>
+        <details class="qa">
+          <summary>Данные куда-то отправляются?</summary>
+          <p>Нет. Инструмент полностью работает в браузере — все вычисления выполняются на вашем
+          устройстве, ничего не загружается на сервер.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Генератор микроразметки Schema.org · демонстрационный проект для портфолио.</p>
+      <p class="muted">Без сторонних JS-библиотек. Все данные обрабатываются локально в браузере.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
